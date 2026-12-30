@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "playwright": "^1.65.1",
+    "save-dev": "^0.0.1-security"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  },
+  "name": "restfulbooker-api-automation",
+  "version": "1.0.0",
+  "description": "API automation using Playwright and TypeScript",
+  "scripts": {
+    "test": "playwright test",
+    "test:api": "playwright test tests/api",
+    "test:report": "playwright show-report",
+    "test:html": "playwright test tests/api --reporter=html"
+
+}
+}
